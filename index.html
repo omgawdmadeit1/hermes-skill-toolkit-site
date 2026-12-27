@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hermes Agent Skills Toolkit — LVL</title>
+<style>
+  :root { --bg:#0f1115; --card:#171b22; --text:#e6e8ec; --muted:#9aa1ac; --accent:#6c8cff; --green:#3fb950; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  .wrap { max-width:760px; margin:0 auto; padding:48px 20px; }
+  .badge { display:inline-block; background:#1d2330; color:var(--accent); padding:6px 14px; border-radius:20px; font-size:13px; font-weight:600; margin-bottom:20px; }
+  h1 { font-size:34px; margin:0 0 12px; line-height:1.2; }
+  .sub { color:var(--muted); font-size:18px; margin-bottom:32px; }
+  .card { background:var(--card); border:1px solid #2a2f3a; border-radius:16px; padding:28px; margin-bottom:24px; }
+  .price { font-size:40px; font-weight:700; }
+  .price small { font-size:16px; color:var(--muted); font-weight:400; }
+  .buy { display:block; width:100%; padding:16px; background:var(--accent); color:#fff; border:none; border-radius:10px; font-size:18px; font-weight:600; text-align:center; text-decoration:none; cursor:pointer; margin-top:20px; }
+  .buy:hover { opacity:.9; }
+  .features { list-style:none; padding:0; margin:0; }
+  .features li { padding:10px 0; border-bottom:1px solid #2a2f3a; display:flex; align-items:center; gap:10px; }
+  .features li:before { content:"✓"; color:var(--green); font-weight:700; }
+  .verified { display:inline-flex; align-items:center; gap:6px; color:var(--green); font-size:14px; font-weight:600; margin-top:12px; }
+  .foot { color:var(--muted); font-size:13px; text-align:center; margin-top:40px; }
+  .download { display:inline-block; margin-top:12px; color:var(--accent); text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="badge">📦 Digital Product — LVL</span>
+  <h1>Hermes Agent Skills Toolkit</h1>
+  <p class="sub">Build, validate, and package professional Agent skills — tested, documented, ready to ship.</p>
+
+  <div class="card">
+    <div class="price">$39 <small>one-time · lifetime updates</small></div>
+    <a class="buy" id="buyBtn" href="#" onclick="return false;">Buy Now — Instant Download</a>
+    <div class="verified">✓ Validated · ✓ Tested · ✓ Installable</div>
+  </div>
+
+  <div class="card">
+    <h3 style="margin-top:0">What's inside</h3>
+    <ul class="features">
+      <li>SKILL.md — validated authoring skill (Four Laws, process, pricing)</li>
+      <li>validate_skill.py — working Python validator for any skill dir</li>
+      <li>package_skill.sh — bash script → packages any skill as ZIP</li>
+      <li>skill-template.md — copy-paste template for new skills</li>
+      <li>Lifetime updates + commercial use license</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3 style="margin-top:0">Preview (free)</h3>
+    <p>Download the sample skill and validate it yourself before buying.</p>
+    <a class="download" href="Hermes-Agent-Skills-Toolkit.zip" download>⬇ Download Free Sample (3.6KB)</a>
+  </div>
+
+  <p class="foot">Sold by LVL · Instant ZIP delivery · Secure checkout</p>
+</div>
+<script>
+  // Stripe checkout link — set the real URL when payment rail is configured.
+  const CHECKOUT_URL = ""; // e.g. https://buy.stripe.com/xxxxx
+  document.getElementById('buyBtn').addEventListener('click', () => {
+    if (CHECKOUT_URL) { window.open(CHECKOUT_URL, '_blank'); }
+    else { alert('Payment link pending. Set the Stripe checkout URL in index.html (line ~72).'); }
+  });
+</script>
+</body>
+</html>
